@@ -1,0 +1,52 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- 가상환경 ---
+venv/
+.venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- 데이터 (모든 단계 폴더 포함) ---
+data/
+**/data/
+datasets/
+**/datasets/
+
+# --- 체크포인트 / 모델 가중치 ---
+checkpoints/
+**/checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# --- 실험 추적 / 로그 ---
+wandb/
+**/wandb/
+runs/
+**/runs/
+logs/
+**/logs/
+outputs/
+**/outputs/
+
+# --- 테스트/타입체크 캐시 ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- OS / 에디터 ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

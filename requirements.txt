@@ -1,0 +1,26 @@
+# torch는 이미 로컬 환경(anaconda base, torch==2.5.1+cu121, CUDA 12.1)에 설치되어 있다는 가정입니다.
+# 새 환경에서 설치할 경우, 아래 torch/torchvision은 본인 CUDA 버전에 맞는 휠로 설치하세요.
+# 예) pip install torch==2.5.1 torchvision --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision
+
+# 수치/학습 유틸
+numpy
+einops
+
+# 데이터 로딩 (캡셔닝/VLA 단계용, 필요 시 사용)
+pillow
+datasets
+
+# 학습 루프 보조
+tqdm
+pyyaml
+
+# 로깅/실험 추적
+wandb
+
+# 시각화
+matplotlib
+
+# 테스트
+pytest
