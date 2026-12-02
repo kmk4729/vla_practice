@@ -62,9 +62,31 @@ Transformer(GPT) → ViT → VLM → VLA 순서로, 핵심 구현부를 직접 �
 
 ## 시작하는 법
 
-```bash
+### 1. 가상환경 생성 (venv)
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+pip install --upgrade pip
+pip install torch==2.5.1 torchvision --index-url https://download.pytorch.org/whl/cu121
 pip install -r requirements.txt
-pytest   # 아직 구현/테스트가 없으므로 "no tests ran"이 정상입니다
+```
+
+Git Bash에서 activate하려면: `source .venv/Scripts/activate`
+
+설치 확인:
+```powershell
+python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+# 2.5.1+cu121 True 가 나오면 정상
+```
+
+`.venv/`는 `.gitignore`에 포함되어 커밋되지 않습니다. 가상환경은 새 터미널을 열 때마다 다시 activate해야 합니다.
+
+### 2. 테스트 실행
+
+```bash
+pytest   # 01_gpt에 테스트가 있으면 결과가 뜨고, 아직 구현 전인 TODO는 실패하는 게 정상입니다
 ```
 
 각 단계 폴더의 README.md에서 목표 → 실행 방법 → 결과 → 배운 점 순으로 채워나가세요.
